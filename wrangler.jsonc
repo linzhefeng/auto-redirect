@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "auto-redirect",
+  "main": "src/worker.ts",
+  "compatibility_date": "2025-07-24",
+  "workers_dev": true,
+
+  // Optional privacy-minimized click events:
+  // "analytics_engine_datasets": [
+  //   { "binding": "CLICKS", "dataset": "auto_redirect_clicks" }
+  // ]
+}
